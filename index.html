@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Free Page Speed Upgrade | Zero Risk Offer</title>
+  <meta name="description" content="I'll rebuild your slowest page for free. No charge unless you see faster load times + more conversions.">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      background: linear-gradient(135deg, #0a0f1e 0%, #0c1222 100%);
+      color: #eef2ff;
+      line-height: 1.5;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 3rem 1rem 2rem;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .badge {
+      display: inline-block;
+      background: #10b981;
+      color: white;
+      font-weight: 600;
+      font-size: 0.8rem;
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+      letter-spacing: 0.5px;
+      margin-bottom: 1.5rem;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      line-height: 1.2;
+      background: linear-gradient(135deg, #ffffff, #a5f3c6);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin-bottom: 1.5rem;
+    }
+
+    .subhead {
+      font-size: 1.3rem;
+      color: #b9c3e6;
+      max-width: 700px;
+      margin: 0 auto 2rem;
+    }
+
+    .guarantee-box {
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      border-radius: 60px;
+      padding: 0.6rem 1.5rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 500;
+      backdrop-filter: blur(4px);
+      margin-bottom: 2rem;
+    }
+
+    /* Cards */
+    .offer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin: 4rem 0;
+    }
+
+    .offer-card {
+      background: rgba(255,255,255,0.03);
+      border-radius: 2rem;
+      padding: 1.8rem;
+      border: 1px solid rgba(255,255,255,0.05);
+      transition: all 0.2s ease;
+    }
+
+    .offer-card:hover {
+      background: rgba(255,255,255,0.06);
+      border-color: rgba(16, 185, 129, 0.3);
+    }
+
+    .offer-card h3 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+      color: #10b981;
+    }
+
+    .offer-card p {
+      color: #b9c3e6;
+      margin-bottom: 1rem;
+    }
+
+    .small-text {
+      font-size: 0.85rem;
+      color: #7c8bc0;
+    }
+
+    /* CTA Form */
+    .cta-section {
+      background: linear-gradient(135deg, #111827 0%, #0f172a 100%);
+      border-radius: 2rem;
+      padding: 3rem 2rem;
+      text-align: center;
+      margin: 3rem 0;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .cta-section h2 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .cta-section p {
+      color: #b9c3e6;
+      margin-bottom: 2rem;
+    }
+
+    .form-group {
+      max-width: 500px;
+      margin: 0 auto 1rem;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 1rem;
+      border-radius: 60px;
+      border: 1px solid #2d3a5e;
+      background: #0a0f1e;
+      color: white;
+      font-size: 1rem;
+      margin-bottom: 1rem;
+      font-family: inherit;
+    }
+
+    button {
+      background: #10b981;
+      color: white;
+      border: none;
+      padding: 1rem 2rem;
+      font-size: 1.2rem;
+      font-weight: 700;
+      border-radius: 60px;
+      cursor: pointer;
+      transition: all 0.2s;
+      width: 100%;
+      max-width: 300px;
+      font-family: inherit;
+    }
+
+    button:hover {
+      background: #059669;
+      transform: scale(1.01);
+    }
+
+    .trust-badge {
+      margin-top: 1.5rem;
+      font-size: 0.8rem;
+      color: #5b6caa;
+    }
+
+    /* steps */
+    .steps {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      margin: 3rem 0;
+    }
+
+    .step {
+      flex: 1;
+      background: rgba(255,255,255,0.02);
+      padding: 1.5rem;
+      border-radius: 1.5rem;
+      text-align: center;
+    }
+
+    .step-number {
+      background: #10b981;
+      width: 36px;
+      height: 36px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 60px;
+      font-weight: bold;
+      margin-bottom: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 4rem;
+      font-size: 0.8rem;
+      color: #4a5a8c;
+      border-top: 1px solid rgba(255,255,255,0.05);
+      padding-top: 2rem;
+    }
+
+    @media (max-width: 700px) {
+      h1 { font-size: 2rem; }
+      .subhead { font-size: 1rem; }
+      .offer-grid { gap: 1rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="hero">
+    <div class="badge">🔥 LIMITED OFFER – 3 SPOTS THIS MONTH</div>
+    <h1>Your slowest page → rebuilt for speed + conversions<br><span style="color:#10b981;">$0 upfront.</span> Pay only if it works.</h1>
+    <div class="guarantee-box">
+      ⚡ 100% Performance Guarantee
+    </div>
+    <p class="subhead">
+      I’ll rebuild ONE high-impact page of your website. If load time doesn’t improve by 40%+<br>
+      AND you don’t see real results (bookings / leads / sales) — you pay nothing.
+    </p>
+  </div>
+
+  <div class="offer-grid">
+    <div class="offer-card">
+      <h3>✅ Local Business</h3>
+      <p><strong>Contact / Booking / Menu page</strong><br>→ Flat $997 after success<br>→ 14-day lift guarantee<br>→ Free Google Maps citation fix</p>
+      <p class="small-text">Restaurants · Salons · Contractors · Retail</p>
+    </div>
+    <div class="offer-card">
+      <h3>🚀 E‑commerce / SaaS</h3>
+      <p><strong>Product / Pricing / Checkout page</strong><br>→ Flat $1,497 after success<br>→ 20+ PageSpeed points guarantee<br>→ Free 7-day performance monitor</p>
+      <p class="small-text">Online stores · Agencies · Lead gen sites</p>
+    </div>
+    <div class="offer-card">
+      <h3>🎁 Bonus (no extra cost)</h3>
+      <p>✅ Before/after video walkthrough<br>✅ One SEO citation update<br>✅ 30 days free maintenance<br>✅ Money-back guarantee</p>
+    </div>
+  </div>
+
+  <div class="steps">
+    <div class="step"><div class="step-number">1</div> You share your slowest URL</div>
+    <div class="step"><div class="step-number">2</div> I rebuild it (2-3 days)</div>
+    <div class="step"><div class="step-number">3</div> You test speed + conversions</div>
+    <div class="step"><div class="step-number">4</div> Pay only if happy → results</div>
+  </div>
+
+  <div class="cta-section" id="claim">
+    <h2>Claim your free page rebuild</h2>
+    <p>No credit card. No contracts. Just a 15-min kickoff call.</p>
+    <form action="https://formspree.io/f/xvznllqw" method="POST">
+      <div class="form-group">
+        <input type="text" name="name" placeholder="Full name" required>
+      </div>
+      <div class="form-group">
+        <input type="email" name="email" placeholder="Business email" required>
+      </div>
+      <div class="form-group">
+        <input type="text" name="website" placeholder="Your website URL" required>
+      </div>
+      <div class="form-group">
+        <select name="business_type" aria-label="Business type" required>
+          <option value="">Business type</option>
+          <option>Local (restaurant/salon/contractor)</option>
+          <option>E-commerce / Shopify</option>
+          <option>SaaS / Agency / Lead gen</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <button type="submit">→ Send my free offer ←</button>
+      <div class="trust-badge">🔒 Only 3 spots left this month. No spam, ever.</div>
+    </form>
+  </div>
+
+  <footer>
+    <p>© 2026 — Zero-Risk Performance Offer. You keep all code changes even if you don’t pay.<br>
+    Guarantee: If page speed & conversions don’t improve measurably, invoice = $0.</p>
+  </footer>
+</div>
+</body>
+</html>
